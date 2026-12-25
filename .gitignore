@@ -3,12 +3,6 @@
 .env.*
 *.env
 
-# Media & Uploads
-assets/photos/*
-!assets/photos/rose*
-!assets/photos/lily*
-*.jpeg
-*.jpg
 
 # Dependencies & Package Managers
 node_modules/
